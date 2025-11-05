@@ -1,0 +1,2904 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AntArray | ISIS-LOC Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AntArray | ISIS-LOC Documentation ">
+      
+      <meta name="description" content="Represents an antenna array configuration for ILS processing. Manages antenna positions, spacing, feeding parameters, and error calculations.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/Bert859/ISIS_LOC/new/master/apiSpec/new?filename=ISIS_LOC_ILS_Processing_AntArray.md&amp;value=---%0Auid%3A%20ISIS_LOC.ILS_Processing.AntArray%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="ISIS-LOC">
+            ISIS-LOC
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="ISIS_LOC.ILS_Processing.AntArray">
+
+
+
+  <h1 id="ISIS_LOC_ILS_Processing_AntArray" data-uid="ISIS_LOC.ILS_Processing.AntArray" class="text-break">
+Class AntArray  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L19"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="ISIS_LOC.html">ISIS_LOC</a>.<a class="xref" href="ISIS_LOC.ILS_Processing.html">ILS_Processing</a></dd></dl>
+  
+  </div>
+
+  <div class="markdown summary"><p>Represents an antenna array configuration for ILS processing.
+Manages antenna positions, spacing, feeding parameters, and error calculations.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class AntArray</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AntArray</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="ISIS_LOC_ILS_Processing_AntArray_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>This class contains the core engineering data and computation logic for an antenna array.
+It uses dependency injection to communicate with the UI layer through <a class="xref" href="ISIS_LOC.ILS_Processing.AntArrayUI.html">AntArrayUI</a> for UI-specific updates.
+The antenna positions are calculated based on theoretical positions plus error corrections.</p>
+</div>
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray__ctor_" data-uid="ISIS_LOC.ILS_Processing.AntArray.#ctor*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray__ctor_ISIS_LOC_ILS_Processing_AntArrayUI_" data-uid="ISIS_LOC.ILS_Processing.AntArray.#ctor(ISIS_LOC.ILS_Processing.AntArrayUI)">
+  AntArray(AntArrayUI?)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L45"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initializes a new instance of the <a class="xref" href="ISIS_LOC.ILS_Processing.AntArray.html">AntArray</a> class.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AntArray(AntArrayUI? antArrayUI = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>antArrayUI</code> <a class="xref" href="ISIS_LOC.ILS_Processing.AntArrayUI.html">AntArrayUI</a></dt>
+    <dd><p>A reference to the UI state management class, injected via DI.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray__ctor_ISIS_LOC_ILS_Processing_AntArrayUI__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>How the DI (Dependency Injection) Container Resolves Dependencies
+When the DI container creates an AntArray instance:</p>
+<ol><li>Automatic Resolution: The container sees the constructor parameter AntArrayUI? antArrayUI.</li><li>Instance Lookup: It looks for a registered AntArrayUI service(which it finds as a singleton).</li><li>Injection: It passes the AntArrayUI singleton instance to the constructor.</li><li>Storage: The constructor stores it in _antArrayUI = antArrayUI.</li></ol>
+</div>
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_EvenNumberArray" data-uid="ISIS_LOC.ILS_Processing.AntArray.EvenNumberArray">
+  EvenNumberArray
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L93"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets a value indicating whether the array has an even number of antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool EvenNumberArray</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> if the number of antennas is even; otherwise, <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntDdmSdmWithUnit_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntDdmSdmWithUnit*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntDdmSdmWithUnit" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntDdmSdmWithUnit">
+  AntDdmSdmWithUnit
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L473"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the computed DDM and SDM values for each antenna, formatted with units for UI display.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[,]? AntDdmSdmWithUnit { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[,]</dt>
+    <dd><p>A 2D array where [0, i] is the DDM and [1, i] is the SDM for antenna i.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntErrorsTableAmp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntErrorsTableAmp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntErrorsTableAmp" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntErrorsTableAmp">
+  AntErrorsTableAmp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L410"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the amplitude errors from the table in the Antenna Errors tab.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? AntErrorsTableAmp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntErrorsTablePhase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntErrorsTablePhase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntErrorsTablePhase" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntErrorsTablePhase">
+  AntErrorsTablePhase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L415"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the phase errors from the table in the Antenna Errors tab.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? AntErrorsTablePhase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntFeedErrorsAmp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntFeedErrorsAmp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntFeedErrorsAmp" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntFeedErrorsAmp">
+  AntFeedErrorsAmp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L424"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the amplitude feed errors used for signal computation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? AntFeedErrorsAmp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_AntFeedErrorsAmp_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>These values are typically copied from <a class="xref" href="ISIS_LOC.ILS_Processing.AntArray.html#ISIS_LOC_ILS_Processing_AntArray_AntErrorsTableAmp">AntErrorsTableAmp</a> but can be modified
+for specific simulations, such as calculating monitor readings with propagated antenna error.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntFeedErrorsPhase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntFeedErrorsPhase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntFeedErrorsPhase" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntFeedErrorsPhase">
+  AntFeedErrorsPhase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L433"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the phase feed errors used for signal computation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? AntFeedErrorsPhase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_AntFeedErrorsPhase_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>These values are typically copied from <a class="xref" href="ISIS_LOC.ILS_Processing.AntArray.html#ISIS_LOC_ILS_Processing_AntArray_AntErrorsTablePhase">AntErrorsTablePhase</a> but can be modified
+for specific simulations, such as calculating monitor readings with propagated antenna error.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntPatternH1_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPatternH1*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntPatternH1" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPatternH1">
+  AntPatternH1
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L145"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the loaded antenna pattern for H1 type antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AntPattern AntPatternH1 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="ISIS_LOC.ILS_Processing.Antennas.AntPattern.html">AntPattern</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntPatternH2_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPatternH2*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntPatternH2" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPatternH2">
+  AntPatternH2
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L150"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the loaded antenna pattern for H2 type antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AntPattern AntPatternH2 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="ISIS_LOC.ILS_Processing.Antennas.AntPattern.html">AntPattern</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntPosErrors_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPosErrors*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntPosErrors" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPosErrors">
+  AntPosErrors
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L260"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the position errors for each antenna. These can be set manually or calculated from rotation and shift.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Point3D[]? AntPosErrors { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="ISIS_LOC.ILS_Processing.Point3D.html">Point3D</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntPosForComput_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPosForComput*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntPosForComput" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPosForComput">
+  AntPosForComput
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L266"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the final antenna positions used for computation, including all errors.
+The antennas are numbered from Right to Left in the approach direction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Point3D[]? AntPosForComput { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="ISIS_LOC.ILS_Processing.Point3D.html">Point3D</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntPosTheo_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPosTheo*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntPosTheo" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntPosTheo">
+  AntPosTheo
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L238"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the theoretical positions of the antennas, without any errors applied.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Point3D[]? AntPosTheo { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="ISIS_LOC.ILS_Processing.Point3D.html">Point3D</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntTypeFileNameH1_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeFileNameH1*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntTypeFileNameH1" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeFileNameH1">
+  AntTypeFileNameH1
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L112"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the name of H1 type antenna pattern file with its extension.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? AntTypeFileNameH1 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntTypeFileNameH2_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeFileNameH2*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntTypeFileNameH2" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeFileNameH2">
+  AntTypeFileNameH2
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L117"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the name of H2 type antenna pattern file with its extension.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? AntTypeFileNameH2 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntTypeFileNames_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeFileNames*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntTypeFileNames" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeFileNames">
+  AntTypeFileNames
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L155"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets a dictionary mapping antenna type names to their corresponding pattern filenames.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Dictionary&lt;string, string&gt; AntTypeFileNames { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntTypeNameH1_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeNameH1*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntTypeNameH1" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeNameH1">
+  AntTypeNameH1
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L102"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the name of the H1 type antenna pattern file, without its extension.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? AntTypeNameH1 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AntTypeNameH2_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeNameH2*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AntTypeNameH2" data-uid="ISIS_LOC.ILS_Processing.AntArray.AntTypeNameH2">
+  AntTypeNameH2
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L107"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the name of H2 type antenna pattern file, without its extension.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? AntTypeNameH2 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_ArrayType_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ArrayType*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_ArrayType" data-uid="ISIS_LOC.ILS_Processing.AntArray.ArrayType">
+  ArrayType
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L73"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the array type configuration.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ArrayType { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0 for single frequency, 1 for dual frequency.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_AzimutClearance_" data-uid="ISIS_LOC.ILS_Processing.AntArray.AzimutClearance*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_AzimutClearance" data-uid="ISIS_LOC.ILS_Processing.AntArray.AzimutClearance">
+  AzimutClearance
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L518"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the azimuth for the clearance monitor in degrees.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double AzimutClearance { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_BaseSpacing_" data-uid="ISIS_LOC.ILS_Processing.AntArray.BaseSpacing*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_BaseSpacing" data-uid="ISIS_LOC.ILS_Processing.AntArray.BaseSpacing">
+  BaseSpacing
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L181"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the base spacing multiplier for equispaced arrays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double BaseSpacing { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_BaseSpacing_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This value is used to calculate antenna positions as multiples of the wavelength.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB2_Amp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB2_Amp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB2_Amp" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB2_Amp">
+  CLR_CSB2_Amp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L302"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the secondary Clearance (CLR) Carrier and Sidebands (CSB2) amplitude feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_CSB2_Amp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB2_Amp_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This property is used for some special cases where a second set of CLR CSB feedings is defined.
+This is comming from ATOLL but not yet implemented in ISIS.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB2_Phase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB2_Phase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB2_Phase" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB2_Phase">
+  CLR_CSB2_Phase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L310"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the secondary Clearance (CLR) Carrier and Sidebands (CSB2) phase feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_CSB2_Phase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB2_Phase_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This property is used for some special cases where a second set of CLR CSB feedings is defined.
+This is comming from ATOLL but not yet implemented in ISIS.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB_Amp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB_Amp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB_Amp" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB_Amp">
+  CLR_CSB_Amp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L285"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Clearance (CLR) Carrier and Sidebands (CSB) amplitude feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_CSB_Amp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB_Phase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB_Phase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_CSB_Phase" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_CSB_Phase">
+  CLR_CSB_Phase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L288"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Clearance (CLR) Carrier and Sidebands (CSB) phase feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_CSB_Phase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO2_Amp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO2_Amp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO2_Amp" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO2_Amp">
+  CLR_SBO2_Amp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L318"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the secondary Clearance (CLR) Sidebands Only (SBO2) amplitude feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_SBO2_Amp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO2_Amp_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This property is used for some special cases where a second set of CLR CSB feedings is defined.
+This is comming from ATOLL but not yet implemented in ISIS.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO2_Phase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO2_Phase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO2_Phase" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO2_Phase">
+  CLR_SBO2_Phase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L326"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the secondary Clearance (CLR) Sidebands Only (SBO2) phase feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_SBO2_Phase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO2_Phase_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This property is used for some special cases where a second set of CLR CSB feedings is defined.
+This is comming from ATOLL but not yet implemented in ISIS.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO_Amp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO_Amp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO_Amp" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO_Amp">
+  CLR_SBO_Amp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L291"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Clearance (CLR) Sidebands Only (SBO) amplitude feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_SBO_Amp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO_Phase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO_Phase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CLR_SBO_Phase" data-uid="ISIS_LOC.ILS_Processing.AntArray.CLR_SBO_Phase">
+  CLR_SBO_Phase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L294"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Clearance (CLR) Sidebands Only (SBO) phase feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CLR_SBO_Phase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CRS_CSB_Amp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_CSB_Amp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CRS_CSB_Amp" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_CSB_Amp">
+  CRS_CSB_Amp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L273"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Course (CRS) Carrier and Sidebands (CSB) amplitude feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CRS_CSB_Amp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CRS_CSB_Phase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_CSB_Phase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CRS_CSB_Phase" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_CSB_Phase">
+  CRS_CSB_Phase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L276"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Course (CRS) Carrier and Sidebands (CSB) phase feedings in degrees.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CRS_CSB_Phase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CRS_SBO_Amp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_SBO_Amp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CRS_SBO_Amp" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_SBO_Amp">
+  CRS_SBO_Amp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L279"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Course (CRS) Sidebands Only (SBO) amplitude feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CRS_SBO_Amp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CRS_SBO_Phase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_SBO_Phase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CRS_SBO_Phase" data-uid="ISIS_LOC.ILS_Processing.AntArray.CRS_SBO_Phase">
+  CRS_SBO_Phase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L282"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Course (CRS) Sidebands Only (SBO) phase feedings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CRS_SBO_Phase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_ClearCourseRatioCl_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ClearCourseRatioCl*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_ClearCourseRatioCl" data-uid="ISIS_LOC.ILS_Processing.AntArray.ClearCourseRatioCl">
+  ClearCourseRatioCl
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L513"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the clearance-to-course signal ratio on the centerline.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ClearCourseRatioCl { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_ClearCourseRatioCl_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This value is used to calculate a factor applied to the clearance amplitude
+to achieve the desired ratio between CRS and CLR on center line.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CouplingAmp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CouplingAmp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CouplingAmp" data-uid="ISIS_LOC.ILS_Processing.AntArray.CouplingAmp">
+  CouplingAmp
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L329"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the mutual coupling amplitude between antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CouplingAmp { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CouplingPhase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CouplingPhase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CouplingPhase" data-uid="ISIS_LOC.ILS_Processing.AntArray.CouplingPhase">
+  CouplingPhase
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L332"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the mutual coupling phase between antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? CouplingPhase { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCLR_CSB_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCLR_CSB*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCLR_CSB" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCLR_CSB">
+  CxFeedingCLR_CSB
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L392"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the computed complex feeding values for CLR CSB signals.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Complex[]? CxFeedingCLR_CSB { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.complex">Complex</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCLR_CSB_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Contains the final complex amplitudes used for signal computation, including
+antenna errors and mutual coupling effects.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCLR_SBO_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCLR_SBO*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCLR_SBO" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCLR_SBO">
+  CxFeedingCLR_SBO
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L401"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the computed complex feeding values for CLR SBO signals.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Complex[]? CxFeedingCLR_SBO { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.complex">Complex</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCLR_SBO_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Contains the final complex amplitudes used for signal computation, including
+antenna errors and mutual coupling effects.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCRS_CSB_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCRS_CSB*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCRS_CSB" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCRS_CSB">
+  CxFeedingCRS_CSB
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L374"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the computed complex feeding values for CRS CSB signals.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Complex[]? CxFeedingCRS_CSB { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.complex">Complex</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCRS_CSB_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Contains the final complex amplitudes used for signal computation, including
+antenna errors and mutual coupling effects.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCRS_SBO_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCRS_SBO*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCRS_SBO" data-uid="ISIS_LOC.ILS_Processing.AntArray.CxFeedingCRS_SBO">
+  CxFeedingCRS_SBO
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L383"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the computed complex feeding values for CRS SBO signals.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Complex[]? CxFeedingCRS_SBO { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.numerics.complex">Complex</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CxFeedingCRS_SBO_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Contains the final complex amplitudes used for signal computation, including
+antenna errors and mutual coupling effects.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_DDMClearanceAtAz_" data-uid="ISIS_LOC.ILS_Processing.AntArray.DDMClearanceAtAz*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_DDMClearanceAtAz" data-uid="ISIS_LOC.ILS_Processing.AntArray.DDMClearanceAtAz">
+  DDMClearanceAtAz
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L532"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the DDM at the clearance monitoring azimuth.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DDMClearanceAtAz { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_DDMClearanceAtAz_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This value will be used as nominal value for the Clearance monitor.</p>
+<ul><li>For dual frequency arrays, this is a user-defined setting. 
+    It is used to compute the CLR SBO level required to achieve this DDM.
+    </li><li>For single frequency arrays, it is computed based on the SBO level setting.</li></ul>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_DdmClrAtAzWithUnit_" data-uid="ISIS_LOC.ILS_Processing.AntArray.DdmClrAtAzWithUnit*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_DdmClrAtAzWithUnit" data-uid="ISIS_LOC.ILS_Processing.AntArray.DdmClrAtAzWithUnit">
+  DdmClrAtAzWithUnit
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L537"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the DDM at the clearance azimuth, formatted with units for UI display.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DdmClrAtAzWithUnit { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_DefaultClearPower_" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultClearPower*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_DefaultClearPower" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultClearPower">
+  DefaultClearPower
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L504"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the default clearance power in Watts.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DefaultClearPower { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_DefaultClearPower_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This value is used to initialize the transmitter power when an array file is loaded.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_DefaultCoursePower_" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultCoursePower*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_DefaultCoursePower" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultCoursePower">
+  DefaultCoursePower
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L496"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the default course power in Watts.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DefaultCoursePower { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_DefaultCoursePower_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This value is used to initialize the transmitter power when an array file is loaded.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_DefaultSignalGenerator_" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultSignalGenerator*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_DefaultSignalGenerator" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultSignalGenerator">
+  DefaultSignalGenerator
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L483"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the default signal generator type associated with the array file.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int DefaultSignalGenerator { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_DefaultSignalGeneratorName_" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultSignalGeneratorName*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_DefaultSignalGeneratorName" data-uid="ISIS_LOC.ILS_Processing.AntArray.DefaultSignalGeneratorName">
+  DefaultSignalGeneratorName
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L488"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the name of the default signal generator.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? DefaultSignalGeneratorName { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_DesignFrequency_" data-uid="ISIS_LOC.ILS_Processing.AntArray.DesignFrequency*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_DesignFrequency" data-uid="ISIS_LOC.ILS_Processing.AntArray.DesignFrequency">
+  DesignFrequency
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L87"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the design frequency of the array in Hz.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DesignFrequency { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_DesignFrequency_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Used for converting spacing between meters and wavelengths.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_EquiSpacingOn_" data-uid="ISIS_LOC.ILS_Processing.AntArray.EquiSpacingOn*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_EquiSpacingOn" data-uid="ISIS_LOC.ILS_Processing.AntArray.EquiSpacingOn">
+  EquiSpacingOn
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L173"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the antenna spacing configuration mode.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool EquiSpacingOn { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True for equispaced mode, false for manual spacing configuration.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_H1_" data-uid="ISIS_LOC.ILS_Processing.AntArray.H1*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_H1" data-uid="ISIS_LOC.ILS_Processing.AntArray.H1">
+  H1
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L122"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the height of H1 type antennas in meters.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double H1 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_H2_" data-uid="ISIS_LOC.ILS_Processing.AntArray.H2*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_H2" data-uid="ISIS_LOC.ILS_Processing.AntArray.H2">
+  H2
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L127"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the height of H2 type antennas in meters.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double H2 { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_HeightSelect_" data-uid="ISIS_LOC.ILS_Processing.AntArray.HeightSelect*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_HeightSelect" data-uid="ISIS_LOC.ILS_Processing.AntArray.HeightSelect">
+  HeightSelect
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L134"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the selection state for the height of each antenna pair.
+The array is numbered from the outer pair to the inner pair.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int[]? HeightSelect { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>[]</dt>
+    <dd><p>An array of integers where 0 represents H1 and 1 represents H2.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_IsDualFreqArray_" data-uid="ISIS_LOC.ILS_Processing.AntArray.IsDualFreqArray*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_IsDualFreqArray" data-uid="ISIS_LOC.ILS_Processing.AntArray.IsDualFreqArray">
+  IsDualFreqArray
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L79"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets a value indicating whether this is a dual frequency array.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsDualFreqArray { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><code>true</code> for dual frequency arrays; otherwise, <code>false</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_MonitorAmpError_" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorAmpError*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_MonitorAmpError" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorAmpError">
+  MonitorAmpError
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L442"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the amplitude error multiplier for monitor simulation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double MonitorAmpError { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_MonitorAmpErrorDisplayUnit_dB_" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorAmpErrorDisplayUnit_dB*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_MonitorAmpErrorDisplayUnit_dB" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorAmpErrorDisplayUnit_dB">
+  MonitorAmpErrorDisplayUnit_dB
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L447"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets a value indicating whether the monitor amplitude error is displayed in dB.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool MonitorAmpErrorDisplayUnit_dB { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_MonitorPhError_" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorPhError*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_MonitorPhError" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorPhError">
+  MonitorPhError
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L452"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the phase error in degrees for monitor simulation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double MonitorPhError { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_MonitorValuesWithAntError_" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorValuesWithAntError*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_MonitorValuesWithAntError" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorValuesWithAntError">
+  MonitorValuesWithAntError
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L458"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the computed monitor DDM values when propagating a single antenna error across the array.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[,]? MonitorValuesWithAntError { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[,]</dt>
+    <dd><p>A 2D array where [monitor, antenna] stores the DDM value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_MonitorValuesWithAntErrorCA_" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorValuesWithAntErrorCA*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_MonitorValuesWithAntErrorCA" data-uid="ISIS_LOC.ILS_Processing.AntArray.MonitorValuesWithAntErrorCA">
+  MonitorValuesWithAntErrorCA
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L463"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the monitor DDM values for the central antenna in odd-numbered arrays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[] MonitorValuesWithAntErrorCA { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_NbOfAnt_" data-uid="ISIS_LOC.ILS_Processing.AntArray.NbOfAnt*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_NbOfAnt" data-uid="ISIS_LOC.ILS_Processing.AntArray.NbOfAnt">
+  NbOfAnt
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L58"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the total number of antennas in the array.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int NbOfAnt { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The total count of antennas, including both left and right antennas and optional central antenna.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_NbOfPairs_" data-uid="ISIS_LOC.ILS_Processing.AntArray.NbOfPairs*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_NbOfPairs" data-uid="ISIS_LOC.ILS_Processing.AntArray.NbOfPairs">
+  NbOfPairs
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L67"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the number of antenna pairs in the array.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int NbOfPairs { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_NbOfPairs_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>For odd-numbered arrays, this represents the number of pairs excluding the central antenna.
+The central antenna index equals NbOfPairs.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_Rotation_" data-uid="ISIS_LOC.ILS_Processing.AntArray.Rotation*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_Rotation" data-uid="ISIS_LOC.ILS_Processing.AntArray.Rotation">
+  Rotation
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L228"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the rotation angle of the entire array in degrees.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double Rotation { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_Spacing_" data-uid="ISIS_LOC.ILS_Processing.AntArray.Spacing*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_Spacing" data-uid="ISIS_LOC.ILS_Processing.AntArray.Spacing">
+  Spacing
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L195"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the antenna spacing values in meters.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? Spacing { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_Spacing_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This array always contains spacing values in meters, regardless of the display unit selection.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_SpacingDisplay_" data-uid="ISIS_LOC.ILS_Processing.AntArray.SpacingDisplay*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_SpacingDisplay" data-uid="ISIS_LOC.ILS_Processing.AntArray.SpacingDisplay">
+  SpacingDisplay
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L204"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the antenna spacing values for display purposes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[]? SpacingDisplay { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_SpacingDisplay_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This array contains spacing values in either meters or wavelengths, depending on the <span class="xref">ISIS_LOC.ILS_Processing.AntArray.SpacingUnitMeters</span> setting.
+It is intended for direct use by the UI.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_Y_Shift_" data-uid="ISIS_LOC.ILS_Processing.AntArray.Y_Shift*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_Y_Shift" data-uid="ISIS_LOC.ILS_Processing.AntArray.Y_Shift">
+  Y_Shift
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L233"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets or sets the Y-axis shift of the entire array in meters.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double Y_Shift { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_ComputeAntFeedings_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeAntFeedings*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_ComputeAntFeedings_System_Int32_System_Int32_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeAntFeedings(System.Int32,System.Int32)">
+  ComputeAntFeedings(int, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L953"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Computes antenna feedings including mutual coupling effects between antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ComputeAntFeedings(int couplingOn, int clr2_On)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>couplingOn</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>1 to include mutual coupling effects, 0 to disable coupling.</p>
+</dd>
+    <dt><code>clr2_On</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>1 to include secondary CLR feeding, 0 for normal operation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_ComputeAntFeedings_System_Int32_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This method calculates complex feeding values for all antenna signals (CRS/CLR CSB/SBO)
+taking into account amplitude/phase errors and mutual coupling between adjacent antennas
+of the same height type.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_ComputeAntSpacing_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeAntSpacing*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_ComputeAntSpacing" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeAntSpacing">
+  ComputeAntSpacing()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L679"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Calculates antenna positions when equispaced mode is selected.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ComputeAntSpacing()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_ComputeAntSpacing_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Updates both theoretical and computational antenna positions based on the base spacing
+and design frequency. Also triggers UI updates for spacing display.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_ComputeDdmClrAtMonitorAz_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeDdmClrAtMonitorAz*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_ComputeDdmClrAtMonitorAz_ISIS_LOC_ILS_Processing_TxBasic_ISIS_LOC_ILS_Processing_RunwayLayout_ISIS_LOC_ILS_Processing_ILS_Compute_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeDdmClrAtMonitorAz(ISIS_LOC.ILS_Processing.TxBasic,ISIS_LOC.ILS_Processing.RunwayLayout,ISIS_LOC.ILS_Processing.ILS_Compute)">
+  ComputeDdmClrAtMonitorAz(TxBasic, RunwayLayout, ILS_Compute)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L1391"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compute DDM at clearance control azimuth</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ComputeDdmClrAtMonitorAz(TxBasic txBasic, RunwayLayout rwyLayout, ILS_Compute ilsCompute)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txBasic</code> <a class="xref" href="ISIS_LOC.ILS_Processing.TxBasic.html">TxBasic</a></dt>
+    <dd><p>Instance of TxBasic class for transmitter settings</p>
+</dd>
+    <dt><code>rwyLayout</code> <a class="xref" href="ISIS_LOC.ILS_Processing.RunwayLayout.html">RunwayLayout</a></dt>
+    <dd><p>Instance of RunwayLayout class for runway parameters</p>
+</dd>
+    <dt><code>ilsCompute</code> <a class="xref" href="ISIS_LOC.ILS_Processing.ILS_Compute.html">ILS_Compute</a></dt>
+    <dd><p>Instance of ILS_Comput class for signal calculations</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_ComputeDdmClrAtMonitorAz_ISIS_LOC_ILS_Processing_TxBasic_ISIS_LOC_ILS_Processing_RunwayLayout_ISIS_LOC_ILS_Processing_ILS_Compute__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This method is used in case of single frequency arrays. For a dual freq localizer, the CLR DDM
+is set and the SBO CLR signal adjusted accordingly. But for a single freq array, the CLR DDM
+depends on the setting of the SBO level. So we compute the DDM at the CLR control azimuth
+in the far field (50 km). This DDM value will be used for the nominal CLR monitor value.</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_ComputeDdmSdmInAnt_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeDdmSdmInAnt*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_ComputeDdmSdmInAnt_ISIS_LOC_ILS_Processing_TxBasic_ISIS_LOC_ILS_Processing_ILS_Compute_System_Boolean_System_Int32_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeDdmSdmInAnt(ISIS_LOC.ILS_Processing.TxBasic,ISIS_LOC.ILS_Processing.ILS_Compute,System.Boolean,System.Int32)">
+  ComputeDdmSdmInAnt(TxBasic, ILS_Compute, bool, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L1227"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>This method computes the DDM and SDM values at each antenna of the array
+It converts the DDM in microAmps or % depending on the user selection
+and updates the table AntDdmSdmWithUnit which is displayed in the UI</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ComputeDdmSdmInAnt(TxBasic txBasic, ILS_Compute ilsComput, bool ddmMicroAmps, int ddmPolarity)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txBasic</code> <a class="xref" href="ISIS_LOC.ILS_Processing.TxBasic.html">TxBasic</a></dt>
+    <dd><p>Instance of the TxBasic class</p>
+</dd>
+    <dt><code>ilsComput</code> <a class="xref" href="ISIS_LOC.ILS_Processing.ILS_Compute.html">ILS_Compute</a></dt>
+    <dd><p>Instance of the ILS_Compt class</p>
+</dd>
+    <dt><code>ddmMicroAmps</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>true if the DDM shoud be displayed in µA, false if %</p>
+</dd>
+    <dt><code>ddmPolarity</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>+1 if DDM positive for 150 Hz predominance,
+-1 if DDM positive for 90 Hz predominance</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_ComputeMonitors_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeMonitors*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_ComputeMonitors_ISIS_LOC_ILS_Processing_TxBasic_ISIS_LOC_ILS_Processing_ILS_Compute_ISIS_LOC_ILS_Processing_RunwayLayout_System_Boolean_" data-uid="ISIS_LOC.ILS_Processing.AntArray.ComputeMonitors(ISIS_LOC.ILS_Processing.TxBasic,ISIS_LOC.ILS_Processing.ILS_Compute,ISIS_LOC.ILS_Processing.RunwayLayout,System.Boolean)">
+  ComputeMonitors(TxBasic, ILS_Compute, RunwayLayout, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L1285"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ComputeMonitors(TxBasic txBasic, ILS_Compute ilsComput, RunwayLayout rwyLayout, bool ddmMicroAmps)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>txBasic</code> <a class="xref" href="ISIS_LOC.ILS_Processing.TxBasic.html">TxBasic</a></dt>
+    <dd></dd>
+    <dt><code>ilsComput</code> <a class="xref" href="ISIS_LOC.ILS_Processing.ILS_Compute.html">ILS_Compute</a></dt>
+    <dd><p>Instance of ILS_Comput class for signal calculations</p>
+</dd>
+    <dt><code>rwyLayout</code> <a class="xref" href="ISIS_LOC.ILS_Processing.RunwayLayout.html">RunwayLayout</a></dt>
+    <dd><p>Instance of the RunwayLayout class</p>
+</dd>
+    <dt><code>ddmMicroAmps</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True if DDM in microAmps, false if in %</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_CopyAntErrorTableToAntFeedErrors_" data-uid="ISIS_LOC.ILS_Processing.AntArray.CopyAntErrorTableToAntFeedErrors*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_CopyAntErrorTableToAntFeedErrors" data-uid="ISIS_LOC.ILS_Processing.AntArray.CopyAntErrorTableToAntFeedErrors">
+  CopyAntErrorTableToAntFeedErrors()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L1164"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Copies the antenna error table values to the antenna feed error tables</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void CopyAntErrorTableToAntFeedErrors()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_CopyAntErrorTableToAntFeedErrors_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The AntFeedErrors tables are used for computation of the ILS signal at a point
+The AntErrorsTable contains the errors set in the Antenna errors tab in the UI
+Depending on the simulation mode, the AntFeedErrors tables can contain other values
+than those of the AntErrorsTable (for example when calculating DDMs in the Monitor tab)</p>
+</div>
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_GetAntAmp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.GetAntAmp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_GetAntAmp_System_Int32_System_Double_" data-uid="ISIS_LOC.ILS_Processing.AntArray.GetAntAmp(System.Int32,System.Double)">
+  GetAntAmp(int, double)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L845"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the amplitude of a given antenna in the array
+depending on the antenna type and the azimuth at which the data is requested</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double GetAntAmp(int iAnt, double azDeg)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>iAnt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Antenna index numbered from right to left in approach direction</p>
+</dd>
+    <dt><code>azDeg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>Azimuth in degree at which the data is requested</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_GetErrorsFromRotAndOffset_" data-uid="ISIS_LOC.ILS_Processing.AntArray.GetErrorsFromRotAndOffset*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_GetErrorsFromRotAndOffset" data-uid="ISIS_LOC.ILS_Processing.AntArray.GetErrorsFromRotAndOffset">
+  GetErrorsFromRotAndOffset()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L753"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Calculates the antenna position errors from the rotation and Y shift values
+Calculates the final antenna positions for computation adding the errors to the theoretical positions
+Sets AntPosErrorsManu to false to indicate that the errors correspond to rotation and shift
+and that the user has not modified them manually</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void GetErrorsFromRotAndOffset()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_LoadSelectedAntArray_" data-uid="ISIS_LOC.ILS_Processing.AntArray.LoadSelectedAntArray*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_LoadSelectedAntArray_System_String_" data-uid="ISIS_LOC.ILS_Processing.AntArray.LoadSelectedAntArray(System.String)">
+  LoadSelectedAntArray(string)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L894"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Asynchronously loads and processes an antenna array file, updating the current state and UI.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task LoadSelectedAntArray(string brandAndFile)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>brandAndFile</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the file to load, including its path relative to the application package.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd><p>A task that represents the asynchronous operation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="ISIS_LOC_ILS_Processing_AntArray_LoadSelectedAntArray_System_String__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This method performs the following steps:
+<ol><li>Loads the specified file from the application package.</li><li>Parses the file content to extract antenna array data.</li><li>Updates the user interface to reflect the loaded data.</li><li>Loads associated antenna patterns and performs final calculations.</li></ol> If the file cannot be loaded or processed, an <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a> is thrown.
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>Thrown if the file cannot be loaded, parsed, or processed successfully.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_SetAllAntErrorsAmp_" data-uid="ISIS_LOC.ILS_Processing.AntArray.SetAllAntErrorsAmp*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_SetAllAntErrorsAmp_System_Double_" data-uid="ISIS_LOC.ILS_Processing.AntArray.SetAllAntErrorsAmp(System.Double)">
+  SetAllAntErrorsAmp(double)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L1183"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the amplitude error value for all antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetAllAntErrorsAmp(double val)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>val</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The amplitude error value to assign to each antenna.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_SetAllAntErrorsPhase_" data-uid="ISIS_LOC.ILS_Processing.AntArray.SetAllAntErrorsPhase*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_SetAllAntErrorsPhase_System_Double_" data-uid="ISIS_LOC.ILS_Processing.AntArray.SetAllAntErrorsPhase(System.Double)">
+  SetAllAntErrorsPhase(double)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L1201"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the phase error value for all antennas.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetAllAntErrorsPhase(double val)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>val</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The phase error value to assign to each antenna</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntHeight_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntHeight*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntHeight_System_Int32_System_Int32_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntHeight(System.Int32,System.Int32)">
+  UpdateAntHeight(int, int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L585"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Updates the height of a specific antenna pair when modified by the user</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateAntHeight(int antTypeIndex, int antIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>antTypeIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0 if antenna type H1, 1 if H2</p>
+</dd>
+    <dt><code>antIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Index of the antenna pair. O defines the outer pair</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntHeights_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntHeights*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntHeights_System_Int32_System_Double_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntHeights(System.Int32,System.Double)">
+  UpdateAntHeights(int, double)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L635"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Updates the theoretical and for compute heights of all antennas of
+a given type (H1 or H2)</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateAntHeights(int antTypeIndex, double val)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>antTypeIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0 if H1 heights, 1 if H2 heights</p>
+</dd>
+    <dt><code>val</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>Value of the height</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntPosErrors_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntPosErrors*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntPosErrors_System_Int32_System_Int32_System_Double_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntPosErrors(System.Int32,System.Int32,System.Double)">
+  UpdateAntPosErrors(int, int, double)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L791"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>This method is called when the user modifies directly the position error</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateAntPosErrors(int dim, int id, double val)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dim</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0:X, 1:Y, 2:Z</p>
+</dd>
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Antenna index</p>
+</dd>
+    <dt><code>val</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>New value for the position error</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntSpacing_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntSpacing*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_UpdateAntSpacing_System_Int32_System_Double_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateAntSpacing(System.Int32,System.Double)">
+  UpdateAntSpacing(int, double)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L717"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Updates the spacing of a specific antenna pair when modified by the user
+Calculates the new theoretical and for computation antenna positions</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateAntSpacing(int id, double val)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>Index of the antenna pair. Index 0 defines the outer pair</p>
+</dd>
+    <dt><code>val</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>Value of the spacing</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_UpdateCentralAntHeight_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateCentralAntHeight*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_UpdateCentralAntHeight_System_Int32_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateCentralAntHeight(System.Int32)">
+  UpdateCentralAntHeight(int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L610"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Applies height H1 or H2 to the central antenna</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateCentralAntHeight(int antTypeIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>antTypeIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>0 if antenna type H1, 1 if H2</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="ISIS_LOC_ILS_Processing_AntArray_UpdateH2_SelectOn_" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateH2_SelectOn*"></a>
+
+  <h3 id="ISIS_LOC_ILS_Processing_AntArray_UpdateH2_SelectOn" data-uid="ISIS_LOC.ILS_Processing.AntArray.UpdateH2_SelectOn">
+  UpdateH2_SelectOn()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L554"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks if there is at least one antenna of type H2 in the array
+If yes H2_SelectOn is set to true
+This is used to enable or disable the H2 antenna pattern display</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UpdateH2_SelectOn()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/Bert859/ISIS_LOC/blob/master/ISIS_LOC/ILS_Processing/Antennas/AntArray.cs/#L19" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

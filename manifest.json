@@ -1,0 +1,1097 @@
+{
+  "source_base_path": "/home/runner/work/ISIS_LOC/ISIS_LOC/ISIS_LOC/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AlertService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AlertService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AlertService",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.AlertService.yml\" sourcestartlinenumber=\"1\">Mock AlertService for documentation generation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AntArray.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AntArray.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AntArray",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.AntArray.yml\" sourcestartlinenumber=\"1\">Represents an antenna array configuration for ILS processing.\nManages antenna positions, spacing, feeding parameters, and error calculations.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AntArrayFileParser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AntArrayFileParser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AntArrayFileParser",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.AntArrayFileParser.yml\" sourcestartlinenumber=\"1\">Handles parsing of antenna array configuration files (.ary format)</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AntArrayUI.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AntArrayUI.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AntArrayUI",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AntPattern.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AntPattern.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AntPattern",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.AntPattern.yml\" sourcestartlinenumber=\"1\">Manages antenna pattern data, including loading from files and interpolation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AntPatternPoint.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AntPatternPoint.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AntPatternPoint",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.AntPatternPoint.yml\" sourcestartlinenumber=\"1\">Represents a single point in an antenna pattern with azimuth, amplitude, and phase values.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Antennas.AntPattern.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Antennas.AntPattern.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Antennas.AntPattern",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.Antennas.AntPattern.yml\" sourcestartlinenumber=\"1\">Manages antenna pattern data, including loading from files and interpolation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Antennas.AntPatternPoint.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Antennas.AntPatternPoint.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Antennas.AntPatternPoint",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.Antennas.AntPatternPoint.yml\" sourcestartlinenumber=\"1\">Represents a single point in an antenna pattern with azimuth, amplitude, and phase values.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Antennas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Antennas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Antennas",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AppTrack.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AppTrack.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AppTrack",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.AzOrbitTrack.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.AzOrbitTrack.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.AzOrbitTrack",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ColorCycler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ColorCycler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ColorCycler",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Constants.Coordinates.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Constants.Coordinates.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Constants.Coordinates",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Constants.Positions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Constants.Positions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Constants.Positions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Constants.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Constants.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Constants",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.Constants.yml\" sourcestartlinenumber=\"1\">Constants used throughout the project</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.CrsStructLimitsSettings.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.CrsStructLimitsSettings.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.CrsStructLimitsSettings",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Comput.Signal.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Comput.Signal.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ILS_Comput.Signal",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Comput.SignalResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Comput.SignalResult.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ILS_Comput.SignalResult",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Comput.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Comput.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ILS_Comput",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Compute.Signal.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Compute.Signal.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ILS_Compute.Signal",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Compute.SignalResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Compute.SignalResult.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ILS_Compute.SignalResult",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Compute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ILS_Compute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ILS_Compute",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Math3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Math3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Math3D",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.MathGeneral.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.MathGeneral.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.MathGeneral",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Matrix-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Matrix-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Matrix<T>",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.Matrix-1.yml\" sourcestartlinenumber=\"1\">Mock implementation of Matrix for documentation generation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.MatrixBuilder-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.MatrixBuilder-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.MatrixBuilder<T>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.MeanValData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.MeanValData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.MeanValData",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Options.FromToPoints.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Options.FromToPoints.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Options.FromToPoints",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Options.SimModes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Options.SimModes.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Options.SimModes",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Options.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Options.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Options",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.PO_ItemCompute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.PO_ItemCompute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Compute.PO_ItemCompute",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SignalVector.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SignalVector.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SignalVector",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetComputeData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetComputeData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetComputeData",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetContourData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetContourData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetContourData",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetToAntData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetToAntData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Compute.SubSheetToAntData",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Compute.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Compute",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Item.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Item.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Item",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Object.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Object.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Object",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Sheet.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Sheet.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Object.PO_Sheet",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PolygPoints.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.PolygPoints.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Object.PolygPoints",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.SubSheet.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.SubSheet.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Object.SubSheet",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PO_ENAC_Object.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PO_ENAC_Object",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PlotData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PlotData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PlotData",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PlotDataHelper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PlotDataHelper.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PlotDataHelper",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PlotRecord.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PlotRecord.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PlotRecord",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PlotType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PlotType.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PlotType",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Plotting.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Plotting.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Plotting",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Point3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Point3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Point3D",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.PointXY.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.PointXY.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.PointXY",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.ReceiverParam.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.ReceiverParam.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.ReceiverParam",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.RunwayLayout.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.RunwayLayout.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.RunwayLayout",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Scale.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Scale.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Scale",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.SensAreaObjDef.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.SensAreaObjDef.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.SensAreaObjDef",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.SensAreaPlotData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.SensAreaPlotData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.SensAreaPlotData",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.SensAreaTrack.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.SensAreaTrack.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.SensAreaTrack",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.SensAreas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.SensAreas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.SensAreas",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.SerializableColor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.SerializableColor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.SerializableColor",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.StaticReceiver.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.StaticReceiver.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.StaticReceiver",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.TxBasic.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.TxBasic.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.TxBasic",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.UnitConversions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.UnitConversions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.UnitConversions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.UnitVector3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.UnitVector3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.UnitVector3D",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.UnitVector3D.yml\" sourcestartlinenumber=\"1\">Mock implementation of UnitVector3D for documentation generation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Vector-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Vector-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Vector<T>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.Vector3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.Vector3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.Vector3D",
+      "Summary": "<p sourcefile=\"api/ISIS_LOC.ILS_Processing.Vector3D.yml\" sourcestartlinenumber=\"1\">Mock implementation of Vector3D for documentation generation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.VectorBuilder-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.VectorBuilder-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.VectorBuilder<T>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.XMLService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.XMLService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing.XMLService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ISIS_LOC.ILS_Processing.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ISIS_LOC.ILS_Processing.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ISIS_LOC.ILS_Processing",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MathNet.Numerics.LinearAlgebra.Matrix-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MathNet.Numerics.LinearAlgebra.Matrix-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MathNet.Numerics.LinearAlgebra.Matrix<T>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MathNet.Numerics.LinearAlgebra.Vector-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MathNet.Numerics.LinearAlgebra.Vector-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MathNet.Numerics.LinearAlgebra.Vector<T>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/MathNet.Numerics.LinearAlgebra.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MathNet.Numerics.LinearAlgebra.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "MathNet.Numerics.LinearAlgebra",
+      "Summary": null
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "api/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "api/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/developer-guide.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/developer-guide.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "articles/toc.html"
+        },
+        ".json": {
+          "relative_path": "articles/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/user-guide.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/user-guide.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
